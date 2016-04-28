@@ -1,5 +1,3 @@
-# How to use the build script
-
 The build script has three purposes.
 
  - Build and test
